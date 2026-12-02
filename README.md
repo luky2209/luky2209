@@ -1,6 +1,6 @@
 # Lucas Molinari
 
-**Desarrollador Full Stack** · React · .NET · PostgreSQL
+**AI-Driven Product Builder** · React · .NET · PostgreSQL
 
 Construyo aplicaciones web completas, con foco en **seguridad**, **rendimiento** y **detalle visual**. Me interesa entender el problema antes de escribir código y dejar cada proyecto documentado, testeado y listo para desplegar.
 
