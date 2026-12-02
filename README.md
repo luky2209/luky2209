@@ -16,7 +16,7 @@ Tienda de ropa con panel de administración, pensada como proyecto de portafolio
 - Catálogo, carrito, cupones, checkout simulado, reseñas moderadas y panel admin
 - Docker, Render + Neon y CI con GitHub Actions
 
-→ [Ver repositorio](https://github.com/luky2209/ProyectoOnix)
+→ [Ver repositorio](https://github.com/luky2209/ProyectoOnix) · [Demo en vivo](https://onyx-demo.onrender.com/) *(Render free: puede tardar 30–60 s en despertar)*
 
 ### ⚡ AURA — Landing experimental
 Landing de una bebida energética ficticia, mobile-first, con estética cromada y neón.
@@ -26,7 +26,7 @@ Landing de una bebida energética ficticia, mobile-first, con estética cromada 
 - Pipeline de imágenes con Sharp y assets en WebP
 - QA con Playwright + axe (accesibilidad, contraste y `prefers-reduced-motion`)
 
-→ [Ver repositorio](https://github.com/luky2209/aura-landing)
+→ [Ver repositorio](https://github.com/luky2209/aura-landing) · [Demo en vivo](https://auralandingweb.netlify.app)
 
 ### 💇‍♀️ Auraliss — Sitio real
 Sitio oficial de Auraliss, emprendimiento de tratamientos capilares.
@@ -36,7 +36,7 @@ Sitio oficial de Auraliss, emprendimiento de tratamientos capilares.
 - Imágenes optimizadas a WebP sin metadatos y buenas prácticas de accesibilidad
 - Código y fotografías © Natalia Guerrieri — todos los derechos reservados
 
-→ [Ver repositorio](https://github.com/luky2209/auraliss-landing)
+→ [Ver repositorio](https://github.com/luky2209/auraliss-landing) · [Demo en vivo](https://auraliss-naty.netlify.app)
 
 ## Stack
 
