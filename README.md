@@ -52,3 +52,4 @@ Sitio oficial de Auraliss, emprendimiento de tratamientos capilares.
 ## Contacto
 
 - GitHub: [@luky2209](https://github.com/luky2209)
+- LinkedIn: [lucas-molinari22](https://www.linkedin.com/in/lucas-molinari22/)
